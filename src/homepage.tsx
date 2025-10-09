@@ -14,7 +14,7 @@ export default function HomePage() {
     <>
       <Header lang={lang} changeLang={(lang: string) => {setLang(lang as Lang)}} ></Header>
       <Space h="xl"></Space>
-      <Text size="lg" ta="left" c="grayUme.8">Here's some work I've done...</Text>
+      <Text size="lg" ta="left" c="defaultText">{lang === "en" ? "Here's some work I've done:" : "Voici mon CV:" }</Text>
       <Portfolio></Portfolio>
     </>
 
