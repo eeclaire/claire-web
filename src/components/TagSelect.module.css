@@ -1,0 +1,5 @@
+.pill {
+    background-color: var(--mantine-color-ume-filled);
+    color: var(--mantine-color-white);
+    font-weight: 500;
+}

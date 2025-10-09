@@ -1,8 +1,10 @@
-
 export type Lang = "en" | "fr";
 
-type Tag = "Angular" |"AWS" | "C" | "Clojure" | "Collaboration" | "Docker" | "DocuSign" | "ElasticSearch" | "Grafana" |
-  "Kafka" | "Leadership" | "PostgreSQL" | "Python" | "REST API" | "RBAC" | "Snowflake" | "SSO" | "TimescaleDB";
+export const tags = [
+  "Angular", "AWS", "C", "Clojure", "Collaboration", "Docker", "DocuSign", "ElasticSearch", "Grafana", "Kafka",
+  "Leadership", "PostgreSQL", "Python", "REST API", "RBAC", "Snowflake", "SSO", "TimescaleDB"
+] as const;
+type Tag = typeof tags[number];
 
 export type CompanyName = "SnoFox" | "FutureProof" | "Orchard" | "Chartbeat";
 

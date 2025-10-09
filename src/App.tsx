@@ -45,7 +45,8 @@ const theme = createTheme({
   components: {
     Text: Text.extend({
       defaultProps: {
-        c: 'defaultText'
+        c: 'defaultText',
+        ta: 'left',
       },
     }),
   },
