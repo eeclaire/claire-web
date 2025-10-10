@@ -1,10 +1,10 @@
-import { work, companies } from "../data/work.ts";
-import { groupBy } from "lodash";
-import Job from "./Job.tsx";
-import { Anchor, Card, Flex, useComputedColorScheme } from "@mantine/core";
-import type { CompanyName, Project } from "../types.tsx";
-import TagSelect from "./TagSelect.tsx";
 import { useState } from "react";
+import { Anchor, Card, Flex, useComputedColorScheme } from "@mantine/core";
+import { groupBy } from "lodash";
+import TagSelect from "./TagSelect.tsx";
+import Job from "./Job.tsx";
+import { companies, work } from "../data/work.ts";
+import type { CompanyName, Project } from "../types.tsx";
 
 export default function Portfolio() {
   const [tags, setTags] = useState<string[]>([]);
@@ -28,7 +28,6 @@ export default function Portfolio() {
     setJobs(selectedJobs as Record<CompanyName, Project[]>);
     setTags(selectedTags);
   }
-
 
   return (
     <>
